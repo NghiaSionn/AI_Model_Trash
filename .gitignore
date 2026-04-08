@@ -3,8 +3,8 @@ myenv/
 venv/
 __pycache__/
 
-# Bỏ qua kho chứa ảnh dataset khổng lồ (Nặng, không cho lên Github)
-dataset/
+# Bỏ qua kho chứa ảnh dataset khổng lồ (Nhưng theo yêu cầu đã mở khóa để upload cho tiện)
+# dataset/
 
 # Cấu hình IDE
 .vscode/
