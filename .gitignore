@@ -1,0 +1,12 @@
+# Bỏ qua thư mục môi trường ảo chứa thư viện (vì quá nặng và thư viện tự cài được bằng pip)
+myenv/
+venv/
+__pycache__/
+
+# Bỏ qua kho chứa ảnh dataset khổng lồ (Nặng, không cho lên Github)
+dataset/
+
+# Cấu hình IDE
+.vscode/
+
+# Nếu file mô hình lớn hơn 100MB sẽ bị github cấm, nhưng mô hình MobileNetV2 chỉ 15MB nên vẫn upload lên được để trưng bày.
